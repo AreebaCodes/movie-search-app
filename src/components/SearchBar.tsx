@@ -1,0 +1,1 @@
+interface SearchBarProps { query: string; onQueryChange: (value: string) => void; } export function SearchBar({ query, onQueryChange }: SearchBarProps) { return ( <input className="search-input" type="text" value={query} onChange={(e) => onQueryChange(e.target.value)} placeholder="Search for a movie..." /> ); }

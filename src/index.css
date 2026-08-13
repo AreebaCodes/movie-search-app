@@ -1,0 +1,1 @@
+ @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap'); * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: 'Inter', sans-serif; background: #FBFAF7; color: #111111; } h1, h2, h3 { font-family: 'Playfair Display', serif; }

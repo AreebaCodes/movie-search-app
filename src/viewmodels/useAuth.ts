@@ -1,0 +1,6 @@
+ import { useState, useEffect } from 'react'; 
+ import { createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged, type User, } from 'firebase/auth';
+  import { auth } from '../firebase/config'; 
+  export function useAuth() { const [user, setUser] = useState<User | null>(null); const [authLoading, setAuthLoading] = useState(true); const [authError, setAuthError] = useState<string | null>(null); useEffect(() => { const unsubscribe = onAuthStateChanged(auth, (currentUser) => { setUser(currentUser); setAuthLoading(false); }); 
+  return unsubscribe; }, []); async function signUp(email: string, password: string) { setAuthError(null); try { await createUserWithEmailAndPassword(auth, email, password); } catch (err) { setAuthError((err as Error).message); } } async function logIn(email: string, password: string) { setAuthError(null); try { await signInWithEmailAndPassword(auth, email, password); } catch (err) { setAuthError((err as Error).message); } } async function logOut() { await signOut(auth); }
+   return { user, authLoading, authError, signUp, logIn, logOut }; }
