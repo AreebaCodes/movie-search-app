@@ -1,0 +1,10 @@
+ .tablist
+  { display: flex; gap: 4px; border-bottom: 2px solid #e0e0e0; } 
+
+ .tab 
+ { padding: 10px 16px; border: none; background: none; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; } 
+
+ .tab-active
+ { border-bottom-color: #3D5A80; font-weight: 600; } 
+ 
+ .tabpanel { padding: 16px 0; }

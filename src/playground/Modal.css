@@ -1,0 +1,7 @@
+ .modal-overlay 
+ { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.5); display: flex; 
+    align-items: center; justify-content: center; z-index: 100; }
+
+ .modal-content { background: white; padding: 24px; border-radius: 8px; max-width: 400px; width: 90%; } 
+
+.modal-close-btn { margin-top: 16px; padding: 8px 16px; cursor: pointer; }
